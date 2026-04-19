@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Planner | Organize Your Academic Journey</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Floating Download Button -->
+    <a href="#" class="download-float" onclick="showDownloadToast(event)">
+        <i class="fas fa-download"></i>
+        <span>Download App</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <div class="logo-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <span class="logo-text">Academic Planner</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#team" class="nav-link">Team</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-cta">Get Started</button>
+        <button class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#home" onclick="toggleMenu()">Home</a>
+        <a href="#features" onclick="toggleMenu()">Features</a>
+        <a href="#how-it-works" onclick="toggleMenu()">How It Works</a>
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#team" onclick="toggleMenu()">Team</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="grid-pattern"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-tag">
+                    <span class="tag-dot"></span>
+                    <span>Student's Best Companion</span>
+                </div>
+                <h1 class="hero-title">
+                    Master Your<br>
+                    <span class="text-gradient">Academic Life</span>
+                </h1>
+                <p class="hero-desc">
+                    Plan smarter, study better, achieve more. The ultimate tool for students 
+                    to organize tasks, track progress, and reach their goals.
+                </p>
+                <div class="hero-actions">
+                    <a href="#features" class="btn-main">
+                        <span>Explore Features</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#how-it-works" class="btn-outline">
+                        <i class="fas fa-play"></i>
+                        <span>See How It Works</span>
+                    </a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-avatars">
+                        <div class="avatar">JD</div>
+                        <div class="avatar">MK</div>
+                        <div class="avatar">SL</div>
+                        <div class="avatar more">+5K</div>
+                    </div>
+                    <p>Trusted by <strong>10,000+</strong> students worldwide</p>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="app-showcase">
+                    <div class="showcase-card main-card">
+                        <div class="card-header">
+                            <div class="dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span>Weekly Planner</span>
+                        </div>
+                        <div class="calendar-grid">
+                            <div class="cal-day">
+                                <span class="day-name">Mon</span>
+                                <div class="day-task urgent">Math</div>
+                                <div class="day-task normal">Eng</div>
+                            </div>
+                            <div class="cal-day">
+                                <span class="day-name">Tue</span>
+                                <div class="day-task optional">Sci</div>
+                            </div>
+                            <div class="cal-day active">
+                                <span class="day-name">Wed</span>
+                                <div class="day-task urgent">Hist</div>
+                                <div class="day-task normal">Math</div>
+                            </div>
+                            <div class="cal-day">
+                                <span class="day-name">Thu</span>
+                                <div class="day-task normal">Read</div>
+                            </div>
+                            <div class="cal-day">
+                                <span class="day-name">Fri</span>
+                                <div class="day-task urgent">Quiz</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-card float-card card-a">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Task Completed!</span>
+                    </div>
+                    <div class="showcase-card float-card card-b">
+                        <i class="fas fa-bell"></i>
+                        <span>3 Reminders</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">Features</span>
+                <h2>Everything You Need to <span class="text-gradient">Succeed</span></h2>
+                <p>Powerful tools designed specifically for students to organize their academic life.</p>
+            </div>
+            
+            <div class="features-layout">
+                <div class="feature-large">
+                    <div class="feature-visual">
+                        <i class="fas fa-calendar-week"></i>
+                    </div>
+                    <div class="feature-content">
+                        <h3>Weekly Planner</h3>
+                        <p>Visualize your entire week at a glance. Organize tasks by day with an intuitive calendar interface that keeps you on track.</p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check"></i> Day-by-day task organization</li>
+                            <li><i class="fas fa-check"></i> Drag-and-drop scheduling</li>
+                            <li><i class="fas fa-check"></i> Color-coded subjects</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <div class="box-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h4>Task Management</h4>
+                        <p>Add, edit, and track tasks with ease</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="box-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h4>Subject Organizer</h4>
+                        <p>Manage all subjects in one place</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="box-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h4>Priority Levels</h4>
+                        <p>Urgent, Normal, and Optional tasks</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="box-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h4>Smart Search</h4>
+                        <p>Find tasks instantly by subject or date</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="box-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h4>Data Saving</h4>
+                        <p>Your data stays safe and accessible</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="box-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Responsive Design</h4>
+                        <p>Access from any device, anywhere</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-container">
+            <div class="section-header light">
+                <span class="section-label">Process</span>
+                <h2>How It <span class="text-gradient">Works</span></h2>
+                <p>Get started in minutes with our simple step-by-step process.</p>
+            </div>
+            
+            <div class="process-flow">
+                <div class="process-step">
+                    <div class="step-image-wrap">
+                        <img src="images/how-it-works/step1-create-account.jpg" alt="Create Account" class="step-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="step-image-placeholder" style="display: none;">
+                            <div class="placeholder-icon">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <span class="placeholder-text">Add Image: step1-create-account.jpg</span>
+                        </div>
+                    </div>
+                    <div class="step-num">01</div>
+                    <div class="step-icon-wrap">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3>Create Account</h3>
+                    <p>Sign up with your email to access personalized planning features.</p>
+                </div>
+                
+                <div class="process-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-image-wrap">
+                        <img src="images/how-it-works/step2-add-subjects.jpg" alt="Add Subjects" class="step-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="step-image-placeholder" style="display: none;">
+                            <div class="placeholder-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <span class="placeholder-text">Add Image: step2-add-subjects.jpg</span>
+                        </div>
+                    </div>
+                    <div class="step-num">02</div>
+                    <div class="step-icon-wrap">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Add Subjects</h3>
+                    <p>Set up your subjects with custom colors for easy identification.</p>
+                </div>
+                
+                <div class="process-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-image-wrap">
+                        <img src="images/how-it-works/step3-create-tasks.jpg" alt="Create Tasks" class="step-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="step-image-placeholder" style="display: none;">
+                            <div class="placeholder-icon">
+                                <i class="fas fa-plus-circle"></i>
+                            </div>
+                            <span class="placeholder-text">Add Image: step3-create-tasks.jpg</span>
+                        </div>
+                    </div>
+                    <div class="step-num">03</div>
+                    <div class="step-icon-wrap">
+                        <i class="fas fa-plus-circle"></i>
+                    </div>
+                    <h3>Create Tasks</h3>
+                    <p>Add assignments with priorities, due dates, and descriptions.</p>
+                </div>
+                
+                <div class="process-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-image-wrap">
+                        <img src="images/how-it-works/step4-track-progress.jpg" alt="Track Progress" class="step-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="step-image-placeholder" style="display: none;">
+                            <div class="placeholder-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <span class="placeholder-text">Add Image: step4-track-progress.jpg</span>
+                        </div>
+                    </div>
+                    <div class="step-num">04</div>
+                    <div class="step-icon-wrap">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Track Progress</h3>
+                    <p>Monitor your completion rate and stay on top of your goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="about-layout">
+                <div class="about-visual">
+                    <div class="about-card mission">
+                        <i class="fas fa-bullseye"></i>
+                        <h3>Our Mission</h3>
+                        <p>Empowering students to achieve academic excellence through better organization and time management.</p>
+                    </div>
+                    <div class="about-card vision">
+                        <i class="fas fa-eye"></i>
+                        <h3>Our Vision</h3>
+                        <p>To become the go-to academic planning tool for students worldwide.</p>
+                    </div>
+                    <div class="floating-stat">
+                        <span class="fs-num">95%</span>
+                        <span class="fs-label">User Satisfaction</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">About Us</span>
+                    <h2>Your Academic Success, <span class="text-gradient">Our Priority</span></h2>
+                    <p><strong>Academic Planner & Review Management System</strong> is a web-based platform designed to help students organize their academic activities using an accessible and easy-to-use website.</p>
+                    <p>The website allows users to plan academic tasks, set short-term study goals, and monitor upcoming academic activities through an online interface.</p>
+                    <p>Our mission is to improve students' time management and academic organization by providing a centralized website that can be accessed through any web browser.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Simple & Intuitive</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Always Accessible</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Student-Focused</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-label">Team</span>
+                <h2>Meet The <span class="text-gradient">Developers</span></h2>
+                <p>A dedicated team of students passionate about helping others succeed.</p>
+            </div>
+            
+            <div class="team-carousel">
+                <div class="team-card lead" onclick="openProfile('ralph')">
+                    <div class="tc-avatar">
+                        <img src="images/profile-ralph.jpg" alt="Ralph Laurence S. Adonis">
+                    </div>
+                    <div class="tc-info">
+                        <h3>Ralph Laurence S. Adonis</h3>
+                        <span class="tc-role">Project Lead</span>
+                    </div>
+                </div>
+                
+                <div class="team-card" onclick="openProfile('darren')">
+                    <div class="tc-avatar">
+                        <img src="images/profile-darren.jpg" alt="Darren Matthew R. Urbano">
+                    </div>
+                    <div class="tc-info">
+                        <h3>Darren Matthew R. Urbano</h3>
+                        <span class="tc-role">Tester</span>
+                    </div>
+                </div>
+                
+                <div class="team-card" onclick="openProfile('john')">
+                    <div class="tc-avatar">
+                        <img src="images/profile-john.jpg" alt="John Michael M. Bautista">
+                    </div>
+                    <div class="tc-info">
+                        <h3>John Michael M. Bautista</h3>
+                        <span class="tc-role">Documenter    </span>
+                    </div>
+                </div>
+                
+                <div class="team-card" onclick="openProfile('liezel')">
+                    <div class="tc-avatar">
+                        <img src="images/profile-liezel.jpg" alt="Liezel Jeraine I. Agosto">
+                    </div>
+                    <div class="tc-info">
+                        <h3>Liezel Jeraine I. Agosto</h3>
+                        <span class="tc-role">Designer</span>
+                    </div>
+                </div>
+                
+                <div class="team-card" onclick="openProfile('tricia')">
+                    <div class="tc-avatar">
+                        <img src="images/profile-tricia.jpg" alt="Tricia Mae S. Leano">
+                    </div>
+                    <div class="tc-info">
+                        <h3>Tricia Mae S. Leano</h3>
+                        <span class="tc-role">Researcher</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Academic Life?</h2>
+                <p>Join thousands of students who are already organizing their studies smarter.</p>
+                <a href="#home" class="btn-main btn-large">
+                    <span>Start Planning Today</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="cta-decoration">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <span class="section-label">Contact</span>
+                    <h2>Get In <span class="text-gradient">Touch</span></h2>
+                    <p>Have questions or feedback? We'd love to hear from you!</p>
+                    
+                    <div class="contact-details">
+                        <div class="cd-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <p>hello@academicplanner.com</p>
+                            </div>
+                        </div>
+                        <div class="cd-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <span>Support</span>
+                                <p>support@academicplanner.com</p>
+                            </div>
+                        </div>
+                        <div class="cd-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <span>Feedback</span>
+                                <p>feedback@academicplanner.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrap">
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label>Your Name</label>
+                                <input type="text" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-field">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label>Subject</label>
+                            <input type="text" placeholder="How can we help?">
+                        </div>
+                        <div class="form-field">
+                            <label>Message</label>
+                            <textarea rows="4" placeholder="Tell us what's on your mind..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-main btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Profile Modal -->
+    <div id="profileModal" class="profile-modal" onclick="closeProfileModal(event)">
+        <div class="profile-card" onclick="event.stopPropagation()">
+            <button class="profile-close" onclick="closeProfileModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <!-- Header with Avatar -->
+            <div class="profile-header-detailed">
+                <div class="profile-avatar-wrap">
+                    <div class="profile-avatar-ring"></div>
+                    <img src="" alt="" class="profile-avatar-img" id="modalAvatar">
+                </div>
+                <div class="profile-title">
+                    <h2 id="modalName">Name</h2>
+                    <span class="profile-badge" id="modalRole">Role</span>
+                </div>
+            </div>
+
+            <!-- Scrollable Content -->
+            <div class="profile-scrollable">
+                <!-- About Section -->
+                <div class="profile-block">
+                    <h3 class="block-title">About Me</h3>
+                    <div class="about-box" id="modalAbout">
+                        Description here...
+                    </div>
+                </div>
+
+                <!-- Major Subjects -->
+                <div class="profile-block">
+                    <h3 class="block-title">My Major Subjects</h3>
+                    <ul class="subjects-list" id="modalSubjects">
+                        <!-- JS will populate -->
+                    </ul>
+                </div>
+
+                <!-- Schedule -->
+                <div class="profile-block">
+                    <h3 class="block-title">Schedule</h3>
+                    <div class="schedule-wrap">
+                        <div class="schedule-header-bar">S.Y 25-26 2ND SEM. SUBJECTS</div>
+                        <table class="schedule-table-detailed">
+                            <thead>
+                                <tr>
+                                    <th>Code</th>
+                                    <th>Subjects</th>
+                                    <th>Time</th>
+                                    <th>Day</th>
+                                    <th>Room</th>
+                                </tr>
+                            </thead>
+                            <tbody id="modalSchedule">
+                                <!-- JS will populate -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Hobbies -->
+                <div class="profile-block">
+                    <h3 class="block-title">My Hobbies</h3>
+                    <div class="hobbies-flex" id="modalHobbies">
+                        <!-- JS will populate -->
+                    </div>
+                </div>
+
+                <!-- Explore Button -->
+                <button class="explore-btn-detailed">Explore More</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span>Message sent successfully!</span>
+    </div>
+
+    <!-- Download Toast -->
+    <div id="downloadToast" class="toast download-toast">
+        <i class="fas fa-download"></i>
+        <span>Download starting...</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
